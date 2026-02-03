@@ -1,0 +1,47 @@
+body{
+    perspective: 500px;
+}
+
+#transforms2{
+    margin-left: 300px;
+    margin-top: 150px;
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+    background-color: #00014e;
+    padding: 10px;
+    color: white;
+
+    /* transform: translate(120px,80px); */
+
+    transform: rotate(360deg);
+
+    /* transform: scale(2,2); */
+
+    /* transform: scaleX(3); */
+
+    /* transform: scaleY(2); */
+
+    /* transform: skewX(-20deg); */
+
+    transform: skewY(20deg);
+}
+
+#transforms3{
+    margin-left: 300px;
+    margin-top: 150px;
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+    background-color: #00014e;
+    padding: 10px;
+    color: white;
+
+    transform: rotateX(3600deg);
+
+    transform: rotateY(50deg);
+
+    transform: rotateZ(150deg);
+
+
+}
